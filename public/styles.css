@@ -20,7 +20,7 @@ button{font-family:inherit;touch-action:manipulation;cursor:pointer}
 /* ---------- startskärm ---------- */
 #startskarm{position:fixed;inset:0;display:grid;place-items:center;background:var(--papper);z-index:50;overflow:auto;padding:16px}
 .startinre{max-width:680px;width:100%;text-align:center;padding:8px 4px 20px}
-#startkotte img{width:104px;height:104px;display:block;margin:0 auto 4px}
+#startkotte img{width:120px;height:120px;display:block;margin:0 auto 4px}
 h1{font-size:1.9rem;margin:.2rem 0 .4rem;letter-spacing:.4px}
 .starttext{font-size:1.05rem;line-height:1.5;color:var(--ink);margin:.5rem 0;text-align:left}
 .starttext.liten{color:var(--damp);font-size:.95rem;text-align:center}
